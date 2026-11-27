@@ -78,6 +78,10 @@
       "rev": "9e0201673e08e997e7cf52afca5565c70bd117f3",
       "src": "https://github.com/j-hui/fidget.nvim"
     },
+    "firenvim": {
+      "rev": "302c105ff79c51d3d362eb37210f95f65285926d",
+      "src": "https://github.com/glacambre/firenvim"
+    },
     "flash.nvim": {
       "rev": "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a",
       "src": "https://github.com/folke/flash.nvim"
@@ -306,6 +310,11 @@
     "nvim-treesitter-textobjects": {
       "rev": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects"
+    },
+    "nvim-trilium": {
+      "rev": "5db8c2e53b52af930bfb362f022855a88fbf1874",
+      "src": "https://github.com/nickrrau/nvim-trilium",
+      "version": "'5db8c2e53b52af930bfb362f022855a88fbf1874'"
     },
     "nvim-web-devicons": {
       "rev": "5f032a85be210cd1c6ac98861eb3b187ff3bd5eb",

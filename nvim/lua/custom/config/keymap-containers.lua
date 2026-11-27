@@ -28,6 +28,7 @@ local containers = {
 	-- obsidian = {key=local_leader.."o", desc="[o]bsidian"}, -- just here so the linter helps us to know where it is used.
 	terminal = { key = "<leader>t", desc = "Terminal" }, -- just here so the linter helps us to know where it is used.
 	org = { key = "<leader>o", desc = "OrgMode" },
+	trilium = { key = "<leader>ot", desc = "Trilium" },
 	window = { key = "<leader>w", desc = "Window" },
 	root = { key = "", desc = "" }, -- just here so the linter helps us to know where it is used.
 }
