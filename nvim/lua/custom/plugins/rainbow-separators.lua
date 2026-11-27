@@ -9,7 +9,7 @@ vim.g.rainbow_delimiters = {
     query = {
         [''] = 'rainbow-delimiters',
         lua = 'rainbow-blocks',
-    
+
     },
     priority = {
         [''] = 110,

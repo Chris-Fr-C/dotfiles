@@ -3,6 +3,9 @@ local macro_group = vim.api.nvim_create_augroup("MacroNotifications", { clear = 
 
 local core = require("custom.config.core")
 
+-- To list all filetypes:
+-- :Telescope filetypes
+
 -- Notification on START recording
 vim.api.nvim_create_autocmd("RecordingEnter", {
   group = macro_group,

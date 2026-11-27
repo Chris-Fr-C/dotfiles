@@ -1,3 +1,4 @@
+-- eager
 local containers = require("custom.config.keymap-containers")
 local style = require("custom.config.style")
 

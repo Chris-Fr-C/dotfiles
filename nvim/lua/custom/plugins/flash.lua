@@ -1,3 +1,4 @@
+-- Eager jump
 local containers = require("custom.config.keymap-containers")
 -- quick jump system.
 vim.pack.add({"https://github.com/folke/flash.nvim"})
