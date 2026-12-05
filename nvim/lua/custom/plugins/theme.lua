@@ -1,20 +1,3 @@
-vim.pack.add({ "https://github.com/Malick-Tammal/chroma.nvim" })
-
-require("chroma").setup({
-	theme = "monokai-fusion", -- startup theme
-	transparency = false, -- set backgrounds to NONE
-	persist = true, -- remember the last applied theme
-	overrides = nil, -- table or function(palette, theme)
-	lualine = { -- optional lualine options
-		transparency = nil, -- override global transparency for lualine
-		overrides = nil, -- table or function(palette, theme)
-	},
-})
-
-if true then
-	return {}
-end
-
 vim.pack.add({
 	"https://github.com/embark-theme/vim",
 	"https://github.com/rebelot/kanagawa.nvim",
@@ -25,7 +8,18 @@ vim.pack.add({
 	"https://github.com/uhs-robert/oasis.nvim",
 	"https://github.com/srcery-colors/srcery-vim",
 	"https://github.com/folke/tokyonight.nvim",
+	"https://github.com/yorumicolors/yorumi.nvim",
+	"https://github.com/fynnfluegge/monet.nvim",
+	"https://github.com/WTFox/luna.nvim",
+	{
+    src = 'https://github.com/daltonmenezes/aura-theme',
+    name = 'aura-theme',
+  },
 })
+
+-- Append the Neovim runtimepath subdirectory so Neovim finds the colorscheme cause aura is within a folder
+vim.opt.rtp:append(vim.fn.stdpath('data') .. '/site/pack/core/opt/aura-theme/packages/neovim')
+
 
 -- https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-hues.md#bundled-color-schemes
 --- @alias Mini "miniwinter"|"minispring"|"miniautumn"
@@ -34,9 +28,8 @@ vim.pack.add({
 --- @alias Carbonfox "carbonfox"|"nightfox"
 --- @alias Cyberdream "cyberdream"|"cyberdream-light"
 --- @alias Oasis "oasis"|"oasis-desert"
----@type "embark"|"tokyonight" | Mini | Kanagawa | Catppuccin |"gruvbox"|Cyberdream|Oasis|"srcery"
--- local selected = 'catppuccin-macchiato'
-local selected = "catppuccin"
+---@type "embark"|"tokyonight" | Mini | Kanagawa | Catppuccin |"gruvbox"|Cyberdream|Oasis|"srcery"|"yorumi"|"monet"|"luna"
+local selected = "aura-soft-dark"
 if selected == "catppuccin" or selected == "catppuccin-macchiato" then
 	require("catppuccin").setup({
 		flavour = "auto", -- auto, latte, frappe, macchiato, mocha

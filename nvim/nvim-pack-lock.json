@@ -13,6 +13,10 @@
       "src": "https://github.com/L3MON4D3/LuaSnip",
       "version": "2.0.0 - 3.0.0"
     },
+    "aura-theme": {
+      "rev": "c607be79c8eeaa5a5d7ac66421f8b5c51d936fe8",
+      "src": "https://github.com/baliestri/aura-theme"
+    },
     "base46": {
       "rev": "267954c8663607823f03a3259bb8deb15688212f",
       "src": "https://github.com/NvChad/base46"
@@ -126,6 +130,10 @@
       "rev": "bf17c96a836ea27c0a7a2650ba385a7783ed322e",
       "src": "https://github.com/lukas-reineke/headlines.nvim"
     },
+    "incline.nvim": {
+      "rev": "debd628e9395f7a9da57bdc31ce75ca6b40a880b",
+      "src": "https://github.com/b0o/incline.nvim"
+    },
     "indent-blankline.nvim": {
       "rev": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
@@ -157,6 +165,10 @@
     "lualine.nvim": {
       "rev": "221ce6b2d999187044529f49da6554a92f740a96",
       "src": "https://github.com/nvim-lualine/lualine.nvim"
+    },
+    "luna.nvim": {
+      "rev": "727c19334528e1b8939f518d1ea43c4e62d98f91",
+      "src": "https://github.com/WTFox/luna.nvim"
     },
     "markview.nvim": {
       "rev": "190bb227c9d3eb4451b81fa16ea3d2efde2d67c5",
@@ -197,6 +209,10 @@
     "modicator.nvim": {
       "rev": "7f867b4980946f115f4ccb922637d70d89a59cb4",
       "src": "https://github.com/mawkler/modicator.nvim"
+    },
+    "monet.nvim": {
+      "rev": "8fba02c535a408d5e5255251665325a69fa12a8e",
+      "src": "https://github.com/fynnfluegge/monet.nvim"
     },
     "neo-tree-tests-source.nvim": {
       "rev": "a9329784ddcb4a24de29c4e43d0e96027c6f9f7f",
@@ -380,6 +396,10 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
+    "posterpole.nvim": {
+      "rev": "405d09ea49333eb8f7f68dfe8545607e7316ec82",
+      "src": "https://github.com/ilof2/posterpole.nvim"
+    },
     "rainbow-delimiters.nvim": {
       "rev": "3a0fc08dd39e8bf034a4cfef3f2845bd5f565a2e",
       "src": "https://github.com/hiphish/rainbow-delimiters.nvim"
@@ -519,6 +539,10 @@
     "xml2lua.nvim": {
       "rev": "c5fa33ad038958e9592df06e8ca6a88f4e7543aa",
       "src": "https://github.com/a-usr/xml2lua.nvim"
+    },
+    "yorumi.nvim": {
+      "rev": "215c343d965c3a57a545b4035a5ffe6af4cc4827",
+      "src": "https://github.com/yorumicolors/yorumi.nvim"
     },
     "zellij-nav.nvim": {
       "rev": "91cc2a642d8927ebde50ced5bf71ba470a0fc116",
