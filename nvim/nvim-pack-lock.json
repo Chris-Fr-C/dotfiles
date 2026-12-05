@@ -34,6 +34,10 @@
       "rev": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3",
       "src": "https://github.com/akinsho/bufferline.nvim"
     },
+    "chroma.nvim": {
+      "rev": "d10d0350cd8873bb893eeb654d8ad51d879ad8e6",
+      "src": "https://github.com/Malick-Tammal/chroma.nvim"
+    },
     "clean-diagnostic": {
       "rev": "18699b3a95e5470cb5038b65adbc9c10dcf302a3",
       "src": "https://github.com/Kurama622/clean-diagnostic"

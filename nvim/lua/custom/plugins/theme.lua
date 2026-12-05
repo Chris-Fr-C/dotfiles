@@ -1,3 +1,20 @@
+vim.pack.add({ "https://github.com/Malick-Tammal/chroma.nvim" })
+
+require("chroma").setup({
+	theme = "monokai-fusion", -- startup theme
+	transparency = false, -- set backgrounds to NONE
+	persist = true, -- remember the last applied theme
+	overrides = nil, -- table or function(palette, theme)
+	lualine = { -- optional lualine options
+		transparency = nil, -- override global transparency for lualine
+		overrides = nil, -- table or function(palette, theme)
+	},
+})
+
+if true then
+	return {}
+end
+
 vim.pack.add({
 	"https://github.com/embark-theme/vim",
 	"https://github.com/rebelot/kanagawa.nvim",
@@ -95,8 +112,8 @@ if selected == "catppuccin" or selected == "catppuccin-macchiato" then
 				indentscope_color = "",
 			},
 			indent_blankline = {
-			   enabled = true,
-			   colored_indent_levels = true,
+				enabled = true,
+				colored_indent_levels = true,
 			},
 			which_key = true,
 			-- For more plugins integrations please scroll down (https://github.com/catppuccin/nvim#integrations)
