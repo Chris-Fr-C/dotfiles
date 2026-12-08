@@ -532,6 +532,10 @@
       "rev": "bb025308a45c67c7c8f0763ba37bc2ee3f534df0",
       "src": "https://github.com/dhruvasagar/vim-table-mode"
     },
+    "vimfluence": {
+      "rev": "a5a6ce2d3647e285c599452f024161a57767e712",
+      "src": "https://github.com/orlandov/vimfluence"
+    },
     "which-key.nvim": {
       "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",
       "src": "https://github.com/folke/which-key.nvim"
