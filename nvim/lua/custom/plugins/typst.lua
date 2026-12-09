@@ -28,6 +28,31 @@ vim.api.nvim_create_autocmd("FileType", {
                 desc = "Preview typst file",
             }
         )
+
+
+    vim.keymap.set("n", containers.local_leader.key .. "c", function()
+      vim.cmd("silent write")
+
+      local overseer = require("overseer")
+      local file = vim.api.nvim_buf_get_name(ev.buf)
+
+      local task = overseer.new_task({
+        cmd = "typst",
+        args = { "watch", file },
+        cwd = vim.fn.fnamemodify(file, ":h"),
+        components = {
+          "default",
+          "on_output_quickfix",
+        },
+      })
+
+      task:start()
+      overseer.open({ enter = false, direction = "bottom" })
+    end, {
+      buffer = ev.buf,
+      desc = "Watch Typst compilation in Overseer",
+    })
+
     end,
 })
 
