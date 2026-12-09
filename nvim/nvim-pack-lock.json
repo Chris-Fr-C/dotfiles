@@ -384,6 +384,10 @@
       "rev": "005368b30cea12ececfbe27240b4269939aac6e6",
       "src": "https://github.com/nvim-orgmode/orgmode"
     },
+    "otter.nvim": {
+      "rev": "0c8ee9b6744e499406ae7da7ca75e753a8ee0698",
+      "src": "https://github.com/jmbuhr/otter.nvim"
+    },
     "outline.nvim": {
       "rev": "2a132953b944561d45b52e4541ebfff71934a742",
       "src": "https://github.com/hedyhli/outline.nvim"
@@ -403,6 +407,10 @@
     "posterpole.nvim": {
       "rev": "405d09ea49333eb8f7f68dfe8545607e7316ec82",
       "src": "https://github.com/ilof2/posterpole.nvim"
+    },
+    "quarto-nvim": {
+      "rev": "17f1e5d664bc615478230dc0240666329efacf9b",
+      "src": "https://github.com/quarto-dev/quarto-nvim"
     },
     "rainbow-delimiters.nvim": {
       "rev": "3a0fc08dd39e8bf034a4cfef3f2845bd5f565a2e",
