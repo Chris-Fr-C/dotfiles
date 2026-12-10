@@ -492,6 +492,10 @@
       "rev": "144564492e2d50b732524f5c9a9bc9045f89a69a",
       "src": "https://github.com/y3owk1n/undo-glow.nvim"
     },
+    "vai.nvim": {
+      "rev": "cf7816ab679f2395bc9fd0807b53dedcebc090ed",
+      "src": "https://github.com/johnpmitsch/vai.nvim"
+    },
     "venv-selector.nvim": {
       "rev": "cc4bb3975de8835291f9bb45889e96c6b2795fc4",
       "src": "https://github.com/linux-cultist/venv-selector.nvim"

@@ -57,5 +57,27 @@ vim.api.nvim_create_autocmd("FileType", {
 		vim.keymap.set("n", containers.local_leader.key .. "rf", function()
 			runner.run_all(true)
 		end, { desc = "run all cells of all languages", silent = true })
+
+
+	vim.api.nvim_create_user_command("QuartoPreviewFile", function()
+	  local file = vim.api.nvim_buf_get_name(0)
+
+	  if file == "" then
+		vim.notify("No file open", vim.log.levels.ERROR)
+		return
+	  end
+
+	  vim.cmd("botright split")
+	  vim.fn.termopen({
+		"quarto",
+		"preview",
+		file,
+		"--to",
+		"html",
+		"--no-browser",
+	  })
+	  vim.cmd("startinsert")
+	end, {})
+
 	end,
 })
