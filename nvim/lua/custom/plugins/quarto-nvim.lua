@@ -58,26 +58,63 @@ vim.api.nvim_create_autocmd("FileType", {
 			runner.run_all(true)
 		end, { desc = "run all cells of all languages", silent = true })
 
+		vim.api.nvim_create_user_command("QuartoPreviewFile", function()
+			local file = vim.api.nvim_buf_get_name(0)
 
-	vim.api.nvim_create_user_command("QuartoPreviewFile", function()
-	  local file = vim.api.nvim_buf_get_name(0)
+			if file == "" then
+				vim.notify("No file open", vim.log.levels.ERROR)
+				return
+			end
 
-	  if file == "" then
-		vim.notify("No file open", vim.log.levels.ERROR)
-		return
-	  end
+			local notified = false
 
-	  vim.cmd("botright split")
-	  vim.fn.termopen({
-		"quarto",
-		"preview",
-		file,
-		"--to",
-		"html",
-		"--no-browser",
-	  })
-	  vim.cmd("startinsert")
-	end, {})
+			vim.fn.jobstart({
+				"quarto",
+				"preview",
+				file,
+				"--to",
+				"html",
+				"--no-browser",
+			}, {
+				on_stdout = function(_, data)
+					for _, line in ipairs(data) do
+						local url = line:match("(https?://[%w%.:%-]+)")
+						if url and not notified then
+							notified = true
+							vim.schedule(function()
+								vim.notify("Quarto preview: " .. url, vim.log.levels.INFO)
+							end)
+						end
+					end
+				end,
 
+				on_stderr = function(_, data)
+					for _, line in ipairs(data) do
+						local url = line:match("(https?://[%w%.:%-]+)")
+						if url and not notified then
+							notified = true
+							vim.schedule(function()
+								vim.notify("Quarto preview: " .. url, vim.log.levels.INFO)
+							end)
+						end
+					end
+				end,
+
+				on_exit = function(_, code)
+					if code ~= 0 then
+						vim.schedule(function()
+							vim.notify("Quarto exited: " .. code, vim.log.levels.ERROR)
+						end)
+					end
+				end,
+			})
+		end, {})
+
+		vim.keymap.set(
+			"n",
+			containers.local_leader.key .. "v",
+			"<CMD>QuartoPreviewFile<CR>",
+			{ desc = "Preview file", silent = true }
+		)
 	end,
 })
