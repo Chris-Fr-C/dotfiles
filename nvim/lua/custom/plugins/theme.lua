@@ -29,7 +29,7 @@ vim.opt.rtp:append(vim.fn.stdpath('data') .. '/site/pack/core/opt/aura-theme/pac
 --- @alias Cyberdream "cyberdream"|"cyberdream-light"
 --- @alias Oasis "oasis"|"oasis-desert"
 ---@type "embark"|"tokyonight" | Mini | Kanagawa | Catppuccin |"gruvbox"|Cyberdream|Oasis|"srcery"|"yorumi"|"monet"|"luna"
-local selected = "aura-soft-dark"
+local selected = "cyberdream"
 if selected == "catppuccin" or selected == "catppuccin-macchiato" then
 	require("catppuccin").setup({
 		flavour = "auto", -- auto, latte, frappe, macchiato, mocha
