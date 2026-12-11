@@ -1,2 +1,6 @@
-[app]
-overall = { bg = "#1e1e2e" }
+# https://github.com/yazi-rs/flavors
+[flavor]
+# dark = "lain"
+dark = "everforest-medium"
+# dark = "tokyo-night"
+# dark = "kanagawa"

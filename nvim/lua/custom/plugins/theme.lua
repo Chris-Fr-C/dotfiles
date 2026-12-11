@@ -11,6 +11,9 @@ vim.pack.add({
 	"https://github.com/yorumicolors/yorumi.nvim",
 	"https://github.com/fynnfluegge/monet.nvim",
 	"https://github.com/WTFox/luna.nvim",
+	"https://github.com/neanias/everforest-nvim",
+	"https://github.com/alibi85/blade-runner.nvim",
+	"https://github.com/navarasu/onedark.nvim",
 	{
     src = 'https://github.com/daltonmenezes/aura-theme',
     name = 'aura-theme',
@@ -28,8 +31,8 @@ vim.opt.rtp:append(vim.fn.stdpath('data') .. '/site/pack/core/opt/aura-theme/pac
 --- @alias Carbonfox "carbonfox"|"nightfox"
 --- @alias Cyberdream "cyberdream"|"cyberdream-light"
 --- @alias Oasis "oasis"|"oasis-desert"
----@type "embark"|"tokyonight" | Mini | Kanagawa | Catppuccin |"gruvbox"|Cyberdream|Oasis|"srcery"|"yorumi"|"monet"|"luna"
-local selected = "cyberdream"
+---@type "embark"|"tokyonight" | Mini | Kanagawa | Catppuccin |"gruvbox"|Cyberdream|Oasis|"srcery"|"yorumi"|"monet"|"luna"|"everforest"|"blade-runner"|"onedark"
+local selected = "onedark"
 if selected == "catppuccin" or selected == "catppuccin-macchiato" then
 	require("catppuccin").setup({
 		flavour = "auto", -- auto, latte, frappe, macchiato, mocha
@@ -131,7 +134,14 @@ elseif selected == "cyberdream" then
 			mini = true,
 		},
 	})
+
+elseif selected == "onedark" then
+	-- Styles are
+	-- dark darker cool deep warm warmer
+	require("onedark").setup { style = 'warm' }
+
 end
+
 
 vim.cmd.colorscheme(selected)
 
