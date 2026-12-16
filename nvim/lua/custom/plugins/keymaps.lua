@@ -30,7 +30,22 @@ vim.keymap.set("n", containers.quit.key .. "q", "<cmd>qa!<cr>", { desc = "Quit v
 vim.keymap.set("n", containers.quit.key .. "o", "<cmd>only!<cr>", { desc = "Others" })
 
 -- Root shortcuts:
-vim.keymap.set("n", containers.root.key .. "<C-q>", "<cmd>bd!<cr>", { desc = "Close buffer" })
+local scratch_buf = nil
+
+vim.keymap.set("n", containers.root.key .. "<C-q>", function()
+  local current = vim.api.nvim_get_current_buf()
+
+  if not scratch_buf or not vim.api.nvim_buf_is_valid(scratch_buf) then
+    scratch_buf = vim.api.nvim_create_buf(false, true)
+  end
+
+  if current == scratch_buf then return end
+
+  vim.api.nvim_win_set_buf(0, scratch_buf)
+  vim.api.nvim_buf_delete(current, { force = true })
+end, { desc = "Close buffer without closing window" })
+-- If I wanted to force close the window too vim.keymap.set("n", containers.root.key .. "<C-q>", "<cmd>bd!<cr>", { desc = "Close buffer" })
+--
 vim.keymap.set("n", containers.root.key .. "<A-q>", "<cmd>qa!<cr>", { desc = "Close all" })
 vim.keymap.set("n", containers.root.key .. "<leader>-", "<cmd>split<cr>", { desc = "Up/Down split" })
 vim.keymap.set("n", containers.root.key .. "<leader>|", "<cmd>vsplit<cr>", { desc = "Left/Right split" })
