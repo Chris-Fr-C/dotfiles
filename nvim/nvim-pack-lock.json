@@ -166,6 +166,10 @@
       "rev": "38af0ab56c6eb8757ee6006dd13ab79c2bc11a49",
       "src": "https://codeberg.org/andyg/leap.nvim"
     },
+    "likec4.nvim": {
+      "rev": "817e08f15dec1fdaaedaad993338c360fb2526ad",
+      "src": "https://github.com/likec4/likec4.nvim"
+    },
     "lsp-timeout.nvim": {
       "rev": "6325906730330105a9adc41d0ceb8499b3072e2b",
       "src": "https://github.com/hinell/lsp-timeout.nvim"
