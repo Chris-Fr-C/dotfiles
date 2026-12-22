@@ -96,7 +96,7 @@ vim.opt.foldenable = true
 vim.opt.foldlevel = 99
 
 -- Toggle fold at cursor position with Ctrl + Tab
-vim.keymap.set("n", "<S-Tab>", "za", {
+vim.keymap.set("n", "<C-Space>", "za", {
     desc = "Toggle fold at cursor",
     silent = true,
 })-- Folding unfolding
