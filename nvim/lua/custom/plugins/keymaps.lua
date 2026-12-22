@@ -88,4 +88,17 @@ vim.keymap.set("n", containers.root.key .. "L", ":bnext<CR>", { silent = true, d
 vim.keymap.set("n", containers.root.key .. "<Tab>", ":tabnext<CR>", { silent = true, desc = "Next tab" })
 vim.keymap.set("n", containers.root.key .. "<S-Tab>", ":tabprevious<CR>", { silent = true, desc = "Previous tab" })
 
+
+
+-- Folding
+vim.opt.foldmethod = "indent"
+vim.opt.foldenable = true
+vim.opt.foldlevel = 99
+
+-- Toggle fold at cursor position with Ctrl + Tab
+vim.keymap.set("n", "<S-Tab>", "za", {
+    desc = "Toggle fold at cursor",
+    silent = true,
+})-- Folding unfolding
+
 return {}
