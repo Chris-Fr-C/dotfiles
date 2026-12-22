@@ -11,6 +11,6 @@ vim.api.nvim_create_autocmd({ "LspAttach" }, {
 		local containers = require("custom.config.keymap-containers")
 		local navbuddy = require("nvim-navbuddy")
 		navbuddy.setup({ lsp = { auto_attach = true } })
-		vim.keymap.set("n", containers.root.key .. "<C-a>", navbuddy.open, { desc = "navbuddy" })
+		vim.keymap.set("n", containers.root.key .. "<C-n>", navbuddy.open, { desc = "navbuddy" })
 	end,
 })
