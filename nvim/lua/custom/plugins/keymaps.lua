@@ -21,6 +21,7 @@ vim.keymap.set("n", containers.config_vim.key .. "r", ":source $MYVIMRC<CR>", { 
 
 -- Quit shortcuts
 vim.keymap.set("n", containers.quit.key .. "a", "<cmd>qa!<cr>", { desc = "[a]ll" })
+vim.keymap.set("n", containers.root.key .. "<C-A-q>", "<cmd>qa!<cr>", { desc = "Quit all" })
 
 -- When closing the last buffer if only neotree was open it caused some issues so i rewrote it.
 vim.keymap.set('n', containers.quit.key .. 'b', '<cmd>q!<cr>', { desc = 'buffer' })
