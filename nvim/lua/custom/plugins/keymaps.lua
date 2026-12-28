@@ -102,4 +102,9 @@ vim.keymap.set("n", "<C-Space>", "za", {
     silent = true,
 })-- Folding unfolding
 
+
+-- Indent but keep visual mode
+vim.keymap.set("x", ">", ">gv", { desc = "Indent and keep selection" })
+vim.keymap.set("x", "<", "<gv", { desc = "Dedent and keep selection" })
+
 return {}
