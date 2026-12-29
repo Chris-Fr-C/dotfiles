@@ -12,7 +12,7 @@ vim.pack.add({
 
 local core = require("custom.config.core")
 --- @type "cmdline_popup"|"mini"|"notify"|"virtualtext"|"split"|"popup"|"message"|"hover"
-local view_type = "mini"
+local view_type = "notify"
 require("noice").setup({
 	-- Force general notifications (like vim.notify) to use mini view cuw less intrusive.
 	--

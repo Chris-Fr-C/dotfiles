@@ -14,7 +14,7 @@ local containers = {
 
 	evaluate = { key = local_leader .. "e", desc = "Evaluate" },
 	diagnostic = { key = "<leader>ct", desc = "Troubles diagnostic" },
-	build = { key = "<leader>b", desc = "Build" },
+	build = { key = local_leader.."o", desc = "Build" },
 	execute = { key = "<leader>x", desc = "Execute" },
 	debug = { key = "<leader>d", desc = "Debug" },
 

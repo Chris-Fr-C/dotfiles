@@ -124,7 +124,7 @@ local servers = {
 	--
 	yamlls = {},
 	-- for dotnet.
-	omnisharp = {},
+	-- omnisharp = {},
 	-- F# Language Server (FSAC).
 	fsautocomplete = {},
 

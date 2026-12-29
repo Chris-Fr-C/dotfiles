@@ -3,18 +3,12 @@ vim.pack.add({
 	"https://github.com/nvim-orgmode/orgmode",
 	"https://github.com/nvim-orgmode/org-bullets.nvim",
 	"https://github.com/chipsenkbeil/org-roam.nvim",
-	"https://github.com/dhruvasagar/vim-table-mode",
 	"https://github.com/hamidi-dev/org-super-agenda.nvim",
 	"https://github.com/nvim-orgmode/telescope-orgmode.nvim",
 })
 
 local containers = require("custom.config.keymap-containers")
 local tom = require("telescope-orgmode")
-
--- Configure vim-table-mode globally to use Org-compatible separators
-vim.g.table_mode_corner = "+"
-vim.g.table_mode_separator = "|"
-vim.g.table_mode_fillchar = "-"
 
 require("org-bullets").setup()
 require("org-super-agenda").setup({})
